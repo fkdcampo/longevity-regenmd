@@ -15,3 +15,6 @@ Source pages are in source-pages/ (English root; French child fr/), and locale c
 
 ## Known launch items
 Existing preview noindex/nofollow metadata is intentionally preserved until production indexing is approved. Existing contact form is not connected to a submission backend. Six linked article destinations were absent from the original export and are not fabricated. Review these and the medical content before public indexing. The French locale translates the surrounding UI; article bodies remain in English.
+
+## Public visual design system
+The visual guide is at `dist/design-system/index.html` → https://longevityregenmd.fr/design-system/. It includes downloadable brand Markdown and JSON tokens for design tools. The guide is deliberately excluded from search indexing; it remains directly accessible. Update the visual guide and its token copy when the visual identity changes.
