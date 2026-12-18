@@ -1,0 +1,484 @@
+{
+  "hassan-bennani": [
+    {
+      "n": 1,
+      "question": "Healthspan vs lifespan: what is the difference?",
+      "answer": "Lifespan is how long you live. Healthspan is how long you live well — with strength, clear thinking, independence, and freedom from disabling disease. The two numbers are no longer the same. Modern medicine has extended lifespan faster than healthspan, so many people now spend their final decade or more managing chronic disease, frailty, and loss of function. Longevity medicine exists to close that gap. The goal is not simply more years — it is compressing the period of decline at the end of life so that the added years are lived at or near full capacity. Every intervention I recommend is judged by one question: does it extend the years of good function, or only the years? Healthspan is the outcome that matters to patients, and it is the outcome we should be measuring.",
+      "sources": []
+    },
+    {
+      "n": 4,
+      "question": "Why does muscle matter as we age?",
+      "answer": "Muscle is not just for movement — it is a metabolic organ. It is the body's largest site of glucose disposal, its reserve of amino acids during illness, and a major determinant of balance, bone loading, and independence. From about age 40 we lose muscle mass and, faster still, muscle strength and power — a process called sarcopenia. That loss predicts falls, fractures, hospitalization, and loss of independence more reliably than many laboratory values. Muscle also talks to the rest of the body: contracting muscle releases signaling molecules that influence the brain, the immune system, and metabolism, and muscle function is inseparable from mitochondrial function — the theme of my Muscle–Mitochondria work. The encouraging news: muscle remains trainable at every age. Progressive resistance training and adequate protein are the most reliable tools we have, and grip strength and chair-stand performance give us simple ways to track what matters.",
+      "sources": []
+    },
+    {
+      "n": 7,
+      "question": "What can biological age tests tell you?",
+      "answer": "Biological age tests — most use DNA methylation patterns called epigenetic clocks — estimate how fast your body is aging compared with your chronological age. Used properly, they can do three things: flag someone aging faster than expected who deserves a closer look; provide a baseline against which to judge whether a program is working; and motivate change by making an invisible process visible. Their limits matter just as much. A single reading is noisy — results vary between tissues, between laboratories, and even between repeated samples. A clock cannot diagnose a disease, and a 'young' result is not a clean bill of health. In my own assessment model I never use a biological age result alone: it sits alongside laboratory markers, body composition, and functional testing. Treat the clock as one instrument on the dashboard — informative over time, misleading in isolation.",
+      "sources": []
+    },
+    {
+      "n": 10,
+      "question": "Which biomarkers help assess healthy aging?",
+      "answer": "No single marker captures healthy aging, so I assess it in panels, by system. Cardiometabolic: ApoB and the lipid panel, fasting glucose, HbA1c, and fasting insulin — the drivers of the diseases that shorten healthspan most. Inflammation: high-sensitivity CRP, interpreted in context. Blood and organ reserve: a complete blood count, kidney and liver panels. Nutritional and hormonal status: vitamin D, B12, iron studies, and thyroid function, with sex hormones where the clinical picture calls for them. Then — just as important — the functional markers no blood draw gives you: grip strength, walking speed, body composition, blood pressure, sleep quality. The value is rarely in one abnormal number; it is in the pattern across systems, and in the trend when the panel is repeated. That pattern is what turns a lab report into a plan.",
+      "sources": []
+    },
+    {
+      "n": 13,
+      "question": "What should you bring to a longevity consultation?",
+      "answer": "Bring information, not just questions — a longevity consultation is only as good as the data it starts from. First, recent laboratory results, ideally from the last twelve months; if you have older panels, bring those too, because trends beat snapshots. Second, a complete list of medications and supplements, with doses — supplements are the most commonly omitted and often the most relevant. Third, your personal and family history: the conditions you have been treated for, surgeries, and what your parents and siblings developed and at what ages. Fourth, any imaging or body-composition results you already have, such as a DEXA scan. Fifth, if you track sleep, activity, or glucose, bring the summaries. Finally, bring your goals in plain words — what you want to still be doing at 75 or 85. The consultation then becomes what it should be: a structured interpretation of your data and a plan built around your priorities, not a sales conversation.",
+      "sources": []
+    },
+    {
+      "n": 16,
+      "question": "Cellular senescence: what happens when cells age?",
+      "answer": "A senescent cell is a cell that has stopped dividing — usually because of damage, stress, or exhausted replication capacity — but refuses to die. In youth this is protective: it helps suppress cancer and coordinate wound healing, and the immune system clears these cells away. With age, clearance falters and senescent cells accumulate. Worse, they are not quiet: they secrete a cocktail of inflammatory signals — the senescence-associated secretory phenotype, or SASP — that damages neighboring tissue and can push nearby cells toward senescence too. This is why senescent cells are sometimes called 'zombie cells,' and why cellular senescence is one of the recognized hallmarks of aging. Compounds that clear senescent cells, called senolytics, are an active research area; early human data exist for a few, but the honest position today is that this field is promising and unproven — not a therapy to promise patients yet.",
+      "sources": []
+    },
+    {
+      "n": 17,
+      "question": "Can epigenetic clocks guide health decisions?",
+      "answer": "Yes — as one input among several, and with clear-eyed limits. The better-validated clocks do more than estimate an age: some were trained on clinical chemistry and mortality risk, and pace-of-aging measures estimate how fast decline is proceeding right now rather than where it stands. That makes clocks reasonable tools for two decisions: who warrants a deeper assessment, and whether a sustained program — sleep, exercise, metabolic control, smoking cessation — coincides with a slowing pace over one to two years. What they should not do is start, stop, or dose a treatment on their own. Results vary by tissue, platform, and laboratory; short-term re-tests mostly measure noise. My rule: measure at baseline, intervene on the fundamentals and on proven risk markers, re-measure at a sensible interval, and interpret the clock alongside labs, body composition, and function. A decision the clock agrees with is stronger; a decision based only on the clock is not a clinical decision.",
+      "sources": []
+    },
+    {
+      "n": 18,
+      "question": "How should longevity care measure progress?",
+      "answer": "The same way any serious clinical program does: define the targets before you start, measure at baseline, and re-measure on a schedule. In practice that means four layers. Laboratory: the markers that were abnormal or central to the plan — ApoB, glycemic markers, inflammatory markers — repeated at defined intervals, not at random. Body composition: DEXA or an equivalent, because the scale cannot tell fat loss from muscle loss. Function: grip strength, walking speed, sit-to-stand, and where appropriate aerobic capacity — the measures that predict independence. And the patient's own report: sleep, energy, pain, and capacity for the activities they care about. Progress is then a pattern, not a number: risk markers moving the right way, muscle and function preserved or improving, and the patient feeling the difference. A program that cannot show you its baseline and its follow-up measurements is asking for faith. Longevity care should ask for data instead.",
+      "sources": []
+    },
+    {
+      "n": 19,
+      "question": "Why can weight loss also mean muscle loss?",
+      "answer": "Because the body does not distinguish between the weight you want to lose and the weight you need to keep. In any period of rapid weight loss — from dieting, illness, or the newer GLP-1–based medications — the energy deficit is met from fat stores and from lean tissue. Some of what the scale celebrates is muscle. That matters because muscle is metabolic protection: losing it lowers glucose disposal, strength, balance, and resilience to illness — the very capacities that define healthspan. The risk is highest in older adults, in rapid loss, and when protein intake and resistance training are absent. This is the central management problem of the GLP-1 era, and it is a manageable one: adequate protein, progressive resistance training at least twice weekly, and body-composition monitoring — not just the scale — so that fat loss is verified and muscle loss is caught early. The goal was never a smaller number. It is a better composition.",
+      "sources": []
+    },
+    {
+      "n": 20,
+      "question": "Beyond BMI: what does body composition tell you?",
+      "answer": "BMI divides weight by height and stops there. It cannot tell fat from muscle, and it cannot tell where fat is carried — yet both distinctions decide risk. Two people with the same BMI can be entirely different patients: one muscular with little visceral fat, the other with low muscle and fat concentrated around the organs. Visceral fat is the metabolically dangerous depot, driving insulin resistance and inflammation; subcutaneous fat is comparatively benign; and low muscle mass — hidden inside a 'normal' BMI — is a frailty risk BMI never sees. Body-composition assessment, most practically by DEXA, separates fat mass, lean mass, visceral fat estimates, and bone density in one scan. Waist circumference adds a simple, honest proxy for visceral fat. In a longevity assessment these numbers change decisions: they distinguish the patient who needs fat loss from the patient who needs muscle gain, and they let us verify that a weight-loss program is removing fat while keeping the tissue that protects healthspan.",
+      "sources": []
+    }
+  ],
+  "roberto-bijos": [
+    {
+      "n": 2,
+      "question": "What is integrative medicine?",
+      "answer": "Integrative medicine combines conventional medical care with complementary approaches selected for their evidence, safety and relevance to the individual. It considers the interaction between physical health, emotional well-being, sleep, movement, nutrition and the social environment. It is not synonymous with alternative medicine: it does not replace a treatment that works with an unproven one. A good integrative plan coordinates the different professionals involved, reviews possible interactions and measures whether the patient is benefiting.",
+      "sources": [
+        [
+          "NIH / NCCIH — Integrative health",
+          "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name"
+        ],
+        [
+          "NIH / NCCIH — Whole-person health",
+          "https://www.nccih.nih.gov/about/nccih-strategic-plan-2021-2025/top-scientific-priorities/research-on-whole-person-health"
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "question": "Is poor sleep affecting healthy aging?",
+      "answer": "Persistent sleep disruption can affect energy, concentration, mood, glucose regulation and cardiovascular health. It can also impair physical recovery and make it harder to maintain regular activity. Older adults generally still need seven to nine hours of sleep, although sleep patterns may change with age. A useful assessment looks at sleep duration and continuity, medications, pain, nocturia and symptoms such as loud snoring or daytime sleepiness. Treatable conditions, including obstructive sleep apnea and insomnia, should not be dismissed as normal aging.",
+      "sources": [
+        [
+          "Related article: Fatigue and sleep apnea",
+          "/teaching-vignette-fatigue-hormones-apnoea/"
+        ],
+        [
+          "NIH / NIA — Sleep and older adults",
+          "https://www.nia.nih.gov/health/sleep/sleep-and-older-adults"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "question": "What happens in an integrative assessment?",
+      "answer": "The assessment starts with understanding your medical history, current diagnoses, medications and supplements, symptoms, lifestyle and personal health goals. A clinician may evaluate vital signs, functional ability and previous test results before deciding which additional examinations are clinically appropriate. The purpose is not to order every available biomarker or prescribe a standard package of therapies. It is to identify priorities, recognize risks that require conventional treatment or specialist referral, and agree on a plan that can be followed and evaluated over time.",
+      "sources": [
+        [
+          "NIH / NCCIH — Integrative health",
+          "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name"
+        ],
+        [
+          "NIH / NCCIH — Whole-person health",
+          "https://www.nccih.nih.gov/about/nccih-strategic-plan-2021-2025/top-scientific-priorities/research-on-whole-person-health"
+        ],
+        [
+          "American Heart Association — Heart-health screening",
+          "https://www.heart.org/en/health-topics/consumer-healthcare/what-is-cardiovascular-disease/heart-health-screenings"
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "question": "How is an integrative care plan personalized?",
+      "answer": "Personalization begins with the presenting concern, existing conditions, medication interactions, age, functional capacity and the patient’s priorities. Interventions should be chosen according to expected benefit, quality of evidence, risks, preferences and practical feasibility. One patient may need treatment of a sleep disorder; another may benefit from physical rehabilitation or better management of cardiovascular risk. The plan should establish measurable goals and a reasonable follow-up interval. If a strategy is ineffective or causes harm, it should be reconsidered rather than simply adding more treatments.",
+      "sources": [
+        [
+          "NIH / NCCIH — Whole-person health",
+          "https://www.nccih.nih.gov/about/nccih-strategic-plan-2021-2025/top-scientific-priorities/research-on-whole-person-health"
+        ],
+        [
+          "NIH / NCCIH — Integrative health",
+          "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name"
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "question": "Can integrative care complement current treatment?",
+      "answer": "Yes. Integrative care can complement existing treatment when it is coordinated with the clinician responsible for that treatment and the additional approach is appropriate. For example, exercise rehabilitation or an evidence-supported mind-body intervention may be useful alongside standard care in some conditions. Supplements and other interventions can interact with medications or complicate existing illnesses, so disclose everything you take. Do not stop or change prescribed treatment without discussing it with the treating professional.",
+      "sources": [
+        [
+          "NIH / NCCIH — Integrative health",
+          "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name"
+        ]
+      ]
+    },
+    {
+      "n": 21,
+      "question": "Muscle preservation: what should you discuss first?",
+      "answer": "Begin with function and risk: has strength, balance, walking ability or the ability to rise from a chair changed? Discuss recent illness, inactivity, medications, unintended weight loss, nutrition and any pain that limits movement. A clinician may use grip strength, chair-stand performance or body-composition testing when indicated. A tailored, progressive strength-training plan and adequate nutrition are central strategies; disease or medication-related causes should also be addressed. The aim is to preserve meaningful abilities and independence, not merely increase a number on a scan.",
+      "sources": [
+        [
+          "Related article: Why muscle is the organ of longevity",
+          "/why-muscle-is-the-organ-of-longevity/"
+        ],
+        [
+          "NIH / NIA — Exercise and physical ability",
+          "https://www.nia.nih.gov/health/exercise-and-physical-activity/three-types-exercise-can-improve-your-health-and-physical"
+        ],
+        [
+          "ESPEN — Muscle function with aging",
+          "https://www.clinicalnutritionjournal.com/article/S0261-5614%2814%2900111-3/fulltext"
+        ]
+      ]
+    },
+    {
+      "n": 22,
+      "question": "Why can recovery take longer with age?",
+      "answer": "Recovery depends on tissue repair, immune signaling, sleep, circulation, nutrition and the ability of muscle to respond to training. Age-related changes, inactivity and chronic disease can reduce physiological reserve, and the muscle-building response to exercise and nutrition may become less efficient. The effect varies considerably: age alone does not determine recovery speed. Gradual progression, sufficient rest and appropriate nutrition support adaptation. Persistent or disproportionate pain, weakness or fatigue deserves assessment rather than being attributed automatically to aging.",
+      "sources": [
+        [
+          "Related article: Recovery tools and the evidence",
+          "/six-recovery-tools-evidence/"
+        ],
+        [
+          "ESPEN — Muscle function with aging",
+          "https://www.clinicalnutritionjournal.com/article/S0261-5614%2814%2900111-3/fulltext"
+        ],
+        [
+          "NIH / NIA — Exercise and physical ability",
+          "https://www.nia.nih.gov/health/exercise-and-physical-activity/three-types-exercise-can-improve-your-health-and-physical"
+        ],
+        [
+          "NIH / NIA — Sleep and older adults",
+          "https://www.nia.nih.gov/health/sleep/sleep-and-older-adults"
+        ]
+      ]
+    },
+    {
+      "n": 23,
+      "question": "PRP vs steroid injections: how do they differ?",
+      "answer": "Platelet-rich plasma (PRP) is prepared from a patient’s own blood and contains concentrated platelets and signaling molecules. Corticosteroid injections use anti-inflammatory medication and may offer short-term relief in knee osteoarthritis. PRP is intended to influence the tissue environment; some trials report symptom improvement, but preparations differ and results are inconsistent. Neither option has established evidence of reliably rebuilding knee cartilage. Risks, including infection and post-injection symptoms, and the potential for transient blood-glucose elevation after corticosteroids, should be discussed alongside alternatives, cost and the patient’s goals.",
+      "sources": [
+        [
+          "Related article: Considering a joint injection",
+          "/counselling-patient-joint-injection/"
+        ],
+        [
+          "AAOS — Knee osteoarthritis guideline",
+          "https://new.aaos.org/globalassets/quality-and-practice-resources/osteoarthritis-of-the-knee/oak3cpg.pdf"
+        ],
+        [
+          "ACR / Arthritis Foundation — Osteoarthritis guideline",
+          "https://rheumatology.org/api/asset/blt6aa092f0134cac9a"
+        ],
+        [
+          "JAMA — RESTORE randomized trial",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8611484/"
+        ]
+      ]
+    },
+    {
+      "n": 24,
+      "question": "Who may or may not be a candidate for PRP?",
+      "answer": "There is no universal candidate for PRP. The first question is whether the diagnosis and proposed injection site match a clinical indication with credible evidence. For knee osteoarthritis, evidence varies by study and guideline; physical therapy and other established options should be discussed first. Active infection, some blood or platelet disorders, cancer-related concerns, medications affecting bleeding, and other clinical conditions can change suitability. A qualified clinician must assess these factors and explain uncertainty, alternatives, risks and realistic outcomes before proceeding. Do not stop anticoagulants on your own.",
+      "sources": [
+        [
+          "Related article: Considering a joint injection",
+          "/counselling-patient-joint-injection/"
+        ],
+        [
+          "GRIIP — PRP indications and contraindications (2025)",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12104799/"
+        ],
+        [
+          "AAOS — Knee osteoarthritis guideline",
+          "https://new.aaos.org/globalassets/quality-and-practice-resources/osteoarthritis-of-the-knee/oak3cpg.pdf"
+        ],
+        [
+          "ACR / Arthritis Foundation — Osteoarthritis guideline",
+          "https://rheumatology.org/api/asset/blt6aa092f0134cac9a"
+        ]
+      ]
+    },
+    {
+      "n": 25,
+      "question": "Stem cells vs exosomes: what is the difference?",
+      "answer": "Stem cells are living cells capable of self-renewal and, depending on their type, differentiation into specialized cells. Exosomes are small extracellular vesicles released by cells; they can carry proteins, lipids and genetic material involved in cell communication, but are not living cells and cannot themselves differentiate or replace a tissue. Some cell-based products have specific FDA-approved medical indications. That does not validate broad claims for anti-aging or joint repair, and no exosome product is FDA-approved for these purposes. Both product identity and indication matter; experimental approaches require appropriate regulatory oversight.",
+      "sources": [
+        [
+          "NIH / NLM — Regenerative medicine",
+          "https://www.ncbi.nlm.nih.gov/mesh/68044968"
+        ],
+        [
+          "FDA — Approved cellular and gene therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/cellular-and-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+        ],
+        [
+          "FDA — Regenerative medicine therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+        ]
+      ]
+    }
+  ],
+  "christopher-walker": [
+    {
+      "n": 3,
+      "question": "What is regenerative medicine?",
+      "answer": "Regenerative medicine develops strategies to repair, replace or restore the function of damaged tissues and cells. It spans cell therapies, tissue engineering, biomaterials, molecular techniques and approaches that influence natural repair processes. It is a field of medicine, not one treatment. Some applications, such as specific blood-forming stem-cell therapies, are established for defined diseases; many other products remain investigational. The critical questions are what tissue and condition are being treated, what evidence supports the intervention, and whether its use has appropriate regulatory authorization.",
+      "sources": [
+        [
+          "Related article: What is regenerative medicine?",
+          "/what-is-regenerative-medicine/"
+        ],
+        [
+          "NIH / NLM — Regenerative medicine",
+          "https://www.ncbi.nlm.nih.gov/mesh/68044968"
+        ],
+        [
+          "FDA — Approved cellular and gene therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/cellular-and-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+        ],
+        [
+          "FDA — Regenerative medicine therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "question": "What are peptides? Is every peptide a treatment?",
+      "answer": "Peptides are chains of amino acids, the building blocks of proteins. Many participate in biological signaling; some are used as medicines, such as insulin and certain GLP-1 receptor agonists. Others are laboratory research compounds with little or no reliable evidence of benefit in patients. A peptide’s biological activity is not proof that administering it will treat a disease. Each compound must be evaluated for its specific indication, formulation, dose, clinical evidence and safety.",
+      "sources": [
+        [
+          "Related article: Peptide safety",
+          "/peptide-safety-patient-questions/"
+        ],
+        [
+          "Journal of Medicinal Chemistry — Therapeutic peptides",
+          "https://pubmed.ncbi.nlm.nih.gov/35961011/"
+        ],
+        [
+          "FDA — Approved drugs Q&A",
+          "https://www.fda.gov/drugs/frequently-asked-questions-popular-topics/approved-drugs-questions-and-answers"
+        ],
+        [
+          "FDA — Safety concerns with certain compounded substances",
+          "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "question": "PRP for knee osteoarthritis: what is the evidence?",
+      "answer": "Several trials suggest PRP can improve pain or function for some people with knee osteoarthritis, but the results are not consistent and protocols vary. The AAOS guideline gives PRP a limited-strength recommendation, while the ACR/Arthritis Foundation guideline recommends against it for knee or hip osteoarthritis because of uncertainty and lack of standardization. In the RESTORE trial, PRP did not significantly improve pain or cartilage loss compared with saline at 12 months. It is not a demonstrated cartilage-regenerating treatment. Discuss diagnosis, rehabilitation, standard treatments, risks and realistic expectations with a clinician.",
+      "sources": [
+        [
+          "Related article: Considering a joint injection",
+          "/counselling-patient-joint-injection/"
+        ],
+        [
+          "AAOS — Knee osteoarthritis guideline",
+          "https://new.aaos.org/globalassets/quality-and-practice-resources/osteoarthritis-of-the-knee/oak3cpg.pdf"
+        ],
+        [
+          "ACR / Arthritis Foundation — Osteoarthritis guideline",
+          "https://rheumatology.org/api/asset/blt6aa092f0134cac9a"
+        ],
+        [
+          "JAMA — RESTORE randomized trial",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8611484/"
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "question": "BPC-157 for recovery: what do we know?",
+      "answer": "BPC-157 is an investigational peptide promoted for tissue recovery. Laboratory and animal research suggests potential effects on repair, but rigorous human evidence for musculoskeletal recovery is very limited, and established clinical benefits and long-term safety have not been demonstrated. FDA has identified significant safety uncertainties, including potential immune reactions and problems with impurities in compounded products. BPC-157 is not an FDA-approved treatment for human recovery. A scientifically plausible mechanism is not the same as a clinically proven therapy; evidence-based rehabilitation and evaluation of the injury remain central.",
+      "sources": [
+        [
+          "Related article: BPC-157 evidence in clinical practice",
+          "/bpc-157-evidence-clinical-practice/"
+        ],
+        [
+          "HSS Journal — BPC-157 systematic review (2025)",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12313605/"
+        ],
+        [
+          "Acta Orthopaedica Belgica — Human evidence for BPC-157 (2026)",
+          "https://pubmed.ncbi.nlm.nih.gov/42885452/"
+        ],
+        [
+          "FDA — Safety concerns with certain compounded substances",
+          "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "question": "What should you ask before regenerative treatment?",
+      "answer": "Ask for the precise diagnosis, the name and source of the proposed product or procedure, and the evidence in patients with your condition. What outcomes are realistically expected, how long might they last, and what remains uncertain? Ask whether the intervention is FDA-approved for the proposed indication, or if investigational, what oversight applies. Discuss risks, alternatives (including no intervention), costs, follow-up and how complications will be managed. A credible clinical discussion should distinguish symptom relief from structural repair and should not rely on testimonials or guarantees.",
+      "sources": [
+        [
+          "Related article: How to read a longevity study",
+          "/how-to-read-a-longevity-study/"
+        ],
+        [
+          "FDA — Regenerative medicine therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+        ],
+        [
+          "MedlinePlus — Informed consent",
+          "https://medlineplus.gov/ency/patientinstructions/000445.htm"
+        ],
+        [
+          "ClinicalTrials.gov — Disclaimer",
+          "https://www.clinicaltrials.gov/about-site/disclaimer"
+        ]
+      ]
+    },
+    {
+      "n": 26,
+      "question": "How can you check regenerative treatment evidence and FDA status?",
+      "answer": "Start with the exact product and intended use; similar names do not mean identical treatments. Look for controlled human trials, systematic reviews and relevant professional guidelines, with patient outcomes rather than laboratory results alone. Search the FDA approved drug and biologic product resources and examine the approved indication and labeling. ClinicalTrials.gov can identify studies, but registration is not FDA approval or proof of safety or effectiveness. FDA clearance of a device used to prepare a product is also not approval of every treatment that uses it.",
+      "sources": [
+        [
+          "Related article: How to read a longevity study",
+          "/how-to-read-a-longevity-study/"
+        ],
+        [
+          "FDA — Approved drugs Q&A",
+          "https://www.fda.gov/drugs/frequently-asked-questions-popular-topics/approved-drugs-questions-and-answers"
+        ],
+        [
+          "FDA — Approved cellular and gene therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/cellular-and-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+        ],
+        [
+          "ClinicalTrials.gov — Disclaimer",
+          "https://www.clinicaltrials.gov/about-site/disclaimer"
+        ],
+        [
+          "FDA — Regenerative medicine therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+        ]
+      ]
+    },
+    {
+      "n": 27,
+      "question": "What should regenerative informed consent cover?",
+      "answer": "Informed consent is a conversation, not simply a signature. It should cover the diagnosis, proposed product or procedure, purpose, evidence and regulatory status, known and uncertain benefits, possible adverse effects, reasonable alternatives, and consequences of choosing no treatment. Discuss practical details including costs, follow-up, who will manage complications and how adverse events can be reported. When research is involved, explain the investigational nature, oversight and voluntary participation. Patients should have sufficient time to ask questions and decide without pressure.",
+      "sources": [
+        [
+          "MedlinePlus — Informed consent",
+          "https://medlineplus.gov/ency/patientinstructions/000445.htm"
+        ],
+        [
+          "FDA — Regenerative medicine therapies",
+          "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+        ],
+        [
+          "ClinicalTrials.gov — Disclaimer",
+          "https://www.clinicaltrials.gov/about-site/disclaimer"
+        ]
+      ]
+    },
+    {
+      "n": 28,
+      "question": "Are all peptide therapies the same?",
+      "answer": "No. Peptides differ in molecular structure, receptor targets, duration of action, route, clinical indications, manufacturing and risk profiles. An FDA-approved peptide medicine has evidence and quality requirements for a defined product and use; an experimental peptide may have only preclinical evidence. Even products sharing a compound name can differ in purity and formulation. Safety must be evaluated for the precise product and patient, not assumed from the word peptide or from the fact that a molecule resembles something made by the body.",
+      "sources": [
+        [
+          "Related article: Peptide safety",
+          "/peptide-safety-patient-questions/"
+        ],
+        [
+          "Journal of Medicinal Chemistry — Therapeutic peptides",
+          "https://pubmed.ncbi.nlm.nih.gov/35961011/"
+        ],
+        [
+          "FDA — Approved drugs Q&A",
+          "https://www.fda.gov/drugs/frequently-asked-questions-popular-topics/approved-drugs-questions-and-answers"
+        ],
+        [
+          "FDA — Compounding Q&A",
+          "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers"
+        ]
+      ]
+    },
+    {
+      "n": 29,
+      "question": "Approved vs experimental peptides: why does it matter?",
+      "answer": "FDA approval means a particular product has undergone review of its evidence, manufacturing quality, labeling, benefits and risks for specified indications. Experimental peptides have not met that standard. An FDA-approved medicine may be prescribed off-label in appropriate circumstances, but this does not mean that the new use itself is FDA-approved. Compounded products are not FDA-approved, even when lawfully prescribed to meet an individual medical need. These distinctions matter because the evidence, oversight and uncertainties differ. Verify the exact product and intended use before making a decision.",
+      "sources": [
+        [
+          "Related article: Assessing a peptide product",
+          "/assessing-a-peptide-a-patient-brings-in/"
+        ],
+        [
+          "FDA — Approved drugs Q&A",
+          "https://www.fda.gov/drugs/frequently-asked-questions-popular-topics/approved-drugs-questions-and-answers"
+        ],
+        [
+          "FDA — Compounding Q&A",
+          "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers"
+        ],
+        [
+          "FDA — Safety concerns with certain compounded substances",
+          "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+        ]
+      ]
+    },
+    {
+      "n": 30,
+      "question": "What should you ask before a peptide treatment?",
+      "answer": "Ask which compound is being considered, what medical problem it is intended to address, and what human clinical evidence supports that use. Is the specific product FDA-approved for this indication, prescribed off-label, compounded, or investigational? Ask about the product source, quality controls, potential interactions, contraindications, side effects, alternatives, monitoring and stopping criteria. A research-use-only product is not a medicine for human consumption. Discuss the decision with a licensed clinician who can review your medical history and explain risks and uncertainties.",
+      "sources": [
+        [
+          "Related article: Assessing a peptide product",
+          "/assessing-a-peptide-a-patient-brings-in/"
+        ],
+        [
+          "FDA — Approved drugs Q&A",
+          "https://www.fda.gov/drugs/frequently-asked-questions-popular-topics/approved-drugs-questions-and-answers"
+        ],
+        [
+          "FDA — Compounding Q&A",
+          "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers"
+        ],
+        [
+          "FDA — Safety concerns with certain compounded substances",
+          "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+        ],
+        [
+          "MedlinePlus — Informed consent",
+          "https://medlineplus.gov/ency/patientinstructions/000445.htm"
+        ]
+      ]
+    }
+  ]
+}

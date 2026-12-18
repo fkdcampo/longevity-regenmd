@@ -1,0 +1,32 @@
+.shell{max-width:none;padding:0}.shell>main{max-width:1080px;margin:auto;padding:60px 6%}.shell>header{margin:0}.shell>footer{margin:0}.shell .brand img{height:auto}.shell header nav a{font-family:'Red Hat Display',sans-serif;font-size:12px}.shell .article__body{max-width:760px}.shell h1{font-size:clamp(42px,5vw,72px)}.shell .lede h1{max-width:850px}
+
+/* Legacy content uses the current light theme and independent content headers. */
+:root{--ink-body:#34443f;--ink-muted:#59665e;--ink-faint:#65716a;--card:#eceee5;--card-raised:#e4e7df;--rule:#d6d9cf;--rule-soft:#e0e3da;--sage-bright:#526a4b}
+html{color-scheme:light}
+.shell{width:100%;max-width:none;padding:0}
+.shell>main{width:100%;max-width:1120px;padding:50px 6%;margin:0 auto}
+.shell main .author-head{height:auto;min-height:0;position:static;z-index:auto;background:transparent;display:grid;grid-template-columns:192px minmax(0,1fr);gap:24px 32px;padding:0 0 32px;margin-bottom:32px;align-items:center;border-bottom:1px solid var(--rule)}
+.shell .author-head__name{font-size:clamp(32px,4.2vw,56px);line-height:1.12;letter-spacing:-.025em;overflow-wrap:anywhere}
+.shell .author-head__photo{width:192px;height:192px;grid-area:1/1}
+.shell .author-head__id{min-width:0;grid-area:1/2}
+.shell .author-head__bio{grid-area:2/1/auto/-1;color:var(--ink-body);font-size:16px;line-height:1.75;margin:0}
+.shell .author-head__facts{grid-area:3/1/auto/-1;line-height:1.7}
+.shell .author-head__role{margin-top:14px;line-height:1.7}
+.shell .prose{color:var(--ink-body);font:16px/1.8 'Red Hat Text',Arial,sans-serif;max-width:780px}
+.shell .prose p{margin:0 0 1.4em}
+.shell .site-header nav a{font-family:'Red Hat Display',Arial,sans-serif}
+@media(max-width:760px){.shell>main{padding:32px 7%}.shell main .author-head{grid-template-columns:88px minmax(0,1fr);gap:20px 18px}.shell .author-head__photo{width:88px;height:88px}.shell .author-head__name{font-size:clamp(26px,6vw,38px)}}
+
+.shell .author-head__photo img,.shell .authorcard__photo{filter:none}
+
+/* Physician FAQs: same visual language and accordion behavior as the home page. */
+.shell .author-faq{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:5%;padding:42px 0 12px;margin-top:56px;align-items:start}
+.shell .author-faq .eyebrow{margin:0 0 14px}
+.shell .author-faq h2{font-size:clamp(34px,4vw,54px);line-height:1.08;letter-spacing:-.025em;margin:0 0 14px}
+.shell .author-faq summary{cursor:pointer;padding:18px 0}
+.shell .author-faq summary h3{font:500 16px/1.5 'Red Hat Text',Arial,sans-serif;margin:0;color:var(--ink-body)}
+.shell .author-faq details p{font:400 15px/1.75 'Red Hat Text',Arial,sans-serif;color:var(--ink-body);padding:0 22px 0 0;margin:0 0 18px}
+.shell .author-faq .faq-sources{font-size:12px;line-height:1.6;color:var(--ink-muted)}
+.shell .author-faq .faq-sources a{text-decoration:underline;text-underline-offset:3px}
+.shell .author-faq summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:760px){.shell .author-faq{grid-template-columns:1fr;gap:20px;padding-top:32px;margin-top:40px}.shell .author-faq details p{padding-right:0}}

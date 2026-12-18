@@ -1,0 +1,6 @@
+# Legacy French preview paths now resolve to the French-first public routes.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^fr/?$ / [R=301,L]
+RewriteRule ^fr/(.*)$ /$1 [R=301,L]
+</IfModule>
