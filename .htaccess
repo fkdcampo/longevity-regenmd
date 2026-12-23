@@ -1,0 +1,11 @@
+# Hostinger Git checks out main at public_html. Serve only the built site.
+RewriteEngine On
+RewriteRule ^\.well-known/ - [L]
+RewriteRule ^fr(?:/(.*))?$ /$1 [R=301,L]
+# Allow an internal rewrite to finish without adding a second dist prefix.
+RewriteRule ^dist(?:/|$) - [L]
+RewriteRule ^$ dist/index.html [L]
+RewriteRule ^(.+)/$ dist/$1/index.html [L]
+RewriteCond %{DOCUMENT_ROOT}/dist/$1/index.html -f
+RewriteRule ^(.+)$ /$1/ [R=302,L]
+RewriteRule ^(.+)$ dist/$1 [L]
