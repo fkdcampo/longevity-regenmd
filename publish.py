@@ -47,5 +47,7 @@ for p in pages:
             node.text=re.sub(re.escape(PREVIEW)+r'[^"\s]*',lambda m:mapped(m.group(),lang,True),node.text)
     dest=DIST/(Path(*rel.parts[1:]) if fr else Path('en')/rel)
     dest.parent.mkdir(parents=True,exist_ok=True)
+    for sheet in body.xpath('//link[@href="/style.css"]'):
+        sheet.set('href','/style.css?v='+__import__('hashlib').sha256((DIST/'style.css').read_bytes()).hexdigest()[:10])
     dest.write_bytes(etree.tostring(body,method='html',encoding='UTF-8',doctype='<!doctype html>'))
 print(f'Published {len(pages)} pages; French /, English /en/.')
