@@ -51,6 +51,17 @@
     @media(max-width:900px){.guide-intro{padding-top:56px}.color-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.guide-section{padding-top:45px;padding-bottom:45px}}
     @media(max-width:620px){.guide-header{padding:20px 6.5%}.guide-header img{width:155px}.guide-intro{grid-template-columns:1fr;gap:26px;padding-top:35px;padding-bottom:36px}.guide-intro h1{font-size:52px;letter-spacing:-1.8px}.guide-nav{gap:14px 18px}.color-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.swatch-color{height:82px}.swatch-caption{padding:11px}.type-grid,.asset-grid,.component-grid{grid-template-columns:1fr;gap:28px}.type-row{grid-template-columns:100px minmax(0,1fr);gap:12px}.portrait-grid{grid-template-columns:1fr;max-width:340px}.social-grid{gap:12px}.social-example{padding:8%}.social-example h3{font-size:clamp(18px,5.4vw,32px);margin:0}.social-example p{font-size:10px;line-height:1.4}.social-example .eyebrow{font-size:7px;letter-spacing:1px;margin:0 0 8px}.social-example .rule{margin:9px 0}.social-example.dark .wordmark{font-size:9px;letter-spacing:0}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  
+    /* Transparent artwork needs a dark ground and its intrinsic ratio. */
+    .guide-header,.guide-footer,.asset-preview:not(.poster),.social-example:not(.dark){
+      background:#101e1a;color:#f9f8f3;border-color:#101e1a
+    }
+    .guide-header a,.guide-footer a,.guide-footer p,.social-example:not(.dark) :is(h3,p){color:inherit}
+    .guide-header a:first-child{min-width:0}
+    img[src="../assets/logo.png"]{display:block;height:auto;object-fit:contain;flex:none;clip-path:inset(0 .32% 1.32% .16%)}
+    .asset-preview:not(.poster) img{max-width:440px}
+    .social-example img{width:75%;max-width:210px}
+    @media(max-width:480px){.social-grid{grid-template-columns:1fr}.social-example h3{font-size:32px}.guide-header{gap:12px}}
   </style>
 </head>
 <body>
@@ -94,7 +105,7 @@
       </div>
     </section>
     <section class="guide-section" id="assets">
-      <h2>Brand assets</h2><p class="intro">Use the original logo and brand photography. Keep the logo proportions, and respect the existing muted, warm portrait treatment.</p>
+      <h2>Brand assets</h2><p class="intro">Use the original logo and brand photography. Place the transparent logo on a dark background, preserve its proportions, and respect the existing muted, warm portrait treatment.</p>
       <div class="asset-grid">
         <div><div class="asset-preview"><img src="../assets/logo.png" alt="Original Longevity RegenMD logo" width="2096" height="560"></div><div class="asset-meta"><strong>Original logo</strong><a href="../assets/logo.png" download>Download PNG ↓</a></div><p class="asset-caption">Transparent background · 2096 × 560</p></div>
         <div><div class="asset-preview poster"><img src="../assets/hero-poster.jpg" alt="Original hero photograph" width="1600" height="900"></div><div class="asset-meta"><strong>Hero imagery</strong><a href="../assets/hero-poster.jpg" download>Download JPG ↓</a></div><p class="asset-caption">Original hero still · 1600 × 900</p></div>
