@@ -62,9 +62,6 @@ h1,h2,h3{font-family:"Red Hat Display",Arial,sans-serif;font-optical-sizing:auto
 /* Physician portrait framing: consistent head scale and eye line, preserving source images. */
 .physician > a:first-child{display:block;aspect-ratio:1/1;overflow:hidden;background:#e7e9e0}
 .physician > a:first-child img{display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;transform-origin:top left;filter:grayscale(1) sepia(.32) contrast(.96);max-height:none}
-.physician > a:first-child[href="/authors/roberto-bijos/"] img{transform:translate(-16%,-11%) scale(1.22)}
-.physician > a:first-child[href="/authors/christopher-walker/"] img{transform:translate(-2.5%,-2%) scale(1.04)}
-.physician > a:first-child[href="/authors/hassan-bennani/"] img{transform:translate(-4%,-3%) scale(1.12)}
 
 /* International language switch, visible on both desktop and mobile. */
 .language-switch{display:flex;align-items:center;gap:6px;white-space:nowrap;flex:none;font:13px "Red Hat Display",Arial,sans-serif}
@@ -74,3 +71,35 @@ h1,h2,h3{font-family:"Red Hat Display",Arial,sans-serif;font-optical-sizing:auto
 .language-switch a:hover{background:#ffffff14}
 .original-language-note{padding:12px 5%;text-align:center;font-size:14px;background:#f0eee8;color:#292e32;margin:0}
 @media(max-width:760px){.site-header{gap:10px}.language-switch{font-size:12px;gap:2px}.language-switch a{padding:4px 3px}.language-switch span{font-size:17px}}
+
+/* Shared portrait framing. Coordinates are in the original PNG pixels. */
+.physician > a:first-child,.portrait-grid .portrait-frame,.shell .author-head__photo{
+  overflow:hidden;aspect-ratio:1;background:radial-gradient(ellipse at 38% 24%,#f4efe5,#d6cfc1 72%,#c3bdaf)
+}
+:is(.physician > a:first-child,.portrait-grid .portrait-frame,.shell .author-head__photo) > img[src]{
+  display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;
+  filter:grayscale(1) sepia(.32) contrast(.96) brightness(var(--light,1));
+  transform-origin:0 0;transform:var(--crop);
+  -webkit-mask:var(--outline) center/100% 100% no-repeat;
+  mask:var(--outline) center/100% 100% no-repeat
+}
+img[src$="/roberto-bijos-extended.png"]{
+  --light:1.09;--crop:translate(-13%,-10%) scale(1.17);
+  --outline:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201254%201254%22%3E%3Cpath%20d%3D%22M0%201254V1110L141%20952Q156%20900%20182%20860L218%20792Q212%20757%20245%20704Q285%20669%20410%20662L458%20640Q505%20595%20534%20589L525%20549Q505%20554%20506%20519L481%20455Q476%20394%20514%20410Q483%20229%20608%20173Q668%20122%20806%20193Q834%20205%20847%20243Q904%20245%20837%20430Q888%20402%20828%20528L808%20594L854%20628L1042%20696Q1078%20698%201073%20729L1094%20780L1146%20860L1254%201090V1254Z%22%2F%3E%3C%2Fsvg%3E")
+}
+img[src$="/christopher-walker.png"]{
+  --light:1;--crop:translate(-1%,1%) scale(1);
+  --outline:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cpath%20d%3D%22M0%20512L18%20477Q24%20429%2060%20354L198%20302L208%20279Q185%20258%20182%20224Q144%20145%20180%20161Q148%2084%20207%2035Q254%20-5%20312%2036Q359%2073%20348%20148Q382%20140%20354%20211L339%20218L334%20256L376%20301L512%20357V512Z%22%2F%3E%3C%2Fsvg%3E")
+}
+img[src$="/hassan-bennani.png"]{
+  --light:1.08;--crop:translate(-7%,0%) scale(1.12);
+  --outline:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cpath%20d%3D%22M7%20512L30%20458L50%20433L111%20293L211%20257Q176%20225%20183%20154Q170%2025%20232%2019Q346%2014%20334%20145Q353%20151%20327%20195L318%20198L321%20227L348%20253Q463%20265%20477%20286L481%20322L512%20402V512Z%22%2F%3E%3C%2Fsvg%3E")
+}
+@media(max-width:440px){
+  .site-header{padding-inline:3%;gap:6px}
+  .site-header .brand{min-width:0;flex:0 1 175px}
+  .site-header .brand img{width:100%;height:auto}
+  .site-header .menu{white-space:nowrap;padding-inline:3px;min-height:44px}
+  .site-header .language-switch a{min-height:40px}
+}
+@media(max-width:370px){.site-header .language-switch span{display:none}.site-header .language-switch a{padding-inline:6px}}
