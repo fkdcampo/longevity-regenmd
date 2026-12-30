@@ -1,5 +1,11 @@
 # Longevity RegenMD — design system
 
+Version 3.0 · revision 05 · 30 December 2026
+
+The new editorial/Blueprint standard is documented in [the full English brand guide](dist/design-system/brand.md), [the interactive Design System](https://longevityregenmd.fr/design-system/) and [tokens](design-system/tokens.json). It applies to all new thematic illustrations, including flowers. Only the English SUBJECT changes in the preserved 23-section master prompt; artwork must be contextually relevant. No changes to the clinical website are approved by this documentation release. The original digital implementation contract is retained below until a separately approved migration.
+
+# Longevity RegenMD — design system
+
 Version 1.0 · extracted from the existing approved interface (December 2026).
 This is a living, AI-readable contract, not a visual redesign. The production CSS is authoritative.
 
